@@ -1,0 +1,59 @@
+.tao-2025-32-test {
+  .tao-signin-banner {
+    margin-bottom: 20px;
+    margin-top: 5px;
+    align-self: stretch;
+    display: flex;
+    width: 100%;
+    height: 15px;
+    flex-direction: row-reverse;
+    @media (max-width: 766px) {
+      justify-content: space-between;
+      height: unset !important;
+      align-items: center;
+    }
+  }
+  .tao-signin-text {
+    margin: unset !important;
+    .signin-link {
+      color: var(--IHG-Master-Brand-Deep-Blue, #1f4456);
+      text-align: right;
+      font-feature-settings: "liga" off, "clig" off;
+      font-family: Graphik-medium;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 160%;
+      text-decoration-line: underline;
+      text-decoration-style: solid;
+      text-decoration-skip-ink: none;
+      text-decoration-thickness: auto;
+      text-underline-offset: auto;
+      cursor: pointer;
+    }
+    .tao-book-faster {
+      color: var(--Gray-Scale-Darker, #555);
+      font-feature-settings: "liga" off, "clig" off;
+      font-family: "Graphik-regular";
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 160%;
+    }
+  }
+
+  .tao-guest-info {
+    color: #000;
+    font-family: Graphik-medium;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 140%;
+  }
+
+  .whois {
+    @media (max-width: 766px) {
+      display: none !important;
+    }
+  }
+}

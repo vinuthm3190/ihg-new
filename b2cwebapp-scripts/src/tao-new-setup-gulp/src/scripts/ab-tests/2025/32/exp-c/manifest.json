@@ -1,0 +1,17 @@
+{
+  "name": "2025-32-C-Payment Testing",
+  "author": "Deepak",
+  "version": "2",
+  "description": "Browser extension test development",
+  "manifest_version": 2,
+  "content_scripts": [
+    {
+      "css": ["dist/styles.css"],
+      "js": ["dist/bundle.js"],
+      "matches": [
+        "https://*.ihg.com/hotels/*/en/pay/payments*",
+        "https://*.ihg.com/*/hotels/*/en/pay/payments*"
+      ]
+    }
+  ]
+}

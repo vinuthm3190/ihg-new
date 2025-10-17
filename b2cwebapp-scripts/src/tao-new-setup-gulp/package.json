@@ -1,0 +1,43 @@
+{
+  "name": "typescript-app",
+  "version": "1.0.0",
+  "description": "Typescript to JS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "generate": "plop"
+  },
+  "author": "Murali Varatharajan",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/jquery": "^3.5.31",
+    "browserify": "^17.0.1",
+    "del": "^3.0.0",
+    "gulp": "^4.0.2",
+    "gulp-browserify": "^0.5.1",
+    "gulp-browserify-typescript": "^1.0.1",
+    "gulp-concat": "^2.6.1",
+    "gulp-concat-css": "^3.1.0",
+    "gulp-rename": "^1.4.0",
+    "gulp-replace": "^1.0.0",
+    "gulp-rimraf": "^1.0.0",
+    "gulp-scss": "^1.4.0",
+    "gulp-sourcemaps": "^2.6.4",
+    "gulp-typescript": "^5.0.0",
+    "gulp-uglify": "^3.0.1",
+    "gulp-uglifycss": "^1.1.0",
+    "parcel": "^2.15.4",
+    "tsify": "^4.0.1",
+    "tslint": "^5.12.1",
+    "typescript": "^3.2.4",
+    "vinyl-buffer": "^1.0.1",
+    "vinyl-paths": "^2.1.0",
+    "vinyl-source-stream": "^2.0.0"
+  },
+  "dependencies": {
+    "@types/web": "^0.0.171",
+    "gulp-sass": "^6.0.1",
+    "jquery": "^3.7.1",
+    "sass": "^1.89.2"
+  }
+}

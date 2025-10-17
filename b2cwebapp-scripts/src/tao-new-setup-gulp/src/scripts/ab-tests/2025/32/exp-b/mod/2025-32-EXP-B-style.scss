@@ -1,0 +1,76 @@
+.tao-2025-32-test {
+  .tao-signin-banner {
+    display: flex;
+    padding: 16px 20px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background: #fff;
+    @media (max-width: 766px) {
+      padding: 10px 20px;
+    }
+    .tao-signin-text {
+      margin: unset !important;
+    }
+
+    .signin-button {
+      border-radius: 3px;
+      border: 1px solid var(--IHG-Master-Brand-Deep-Blue, #1f4456);
+      background: var(--IHG-Master-Brand-Deep-Blue, #1f4456);
+      display: flex;
+      height: 32px;
+      padding: 7px;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      color: var(--gray-scale-lightest-white, #fff);
+      text-align: center;
+      font-feature-settings: "liga" off, "clig" off;
+      font-family: Inter;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 150%;
+      @media (max-width: 766px) {
+        display: none !important;
+      }
+    }
+    .tao-already-member {
+      color: var(--Gray-Scale-Darker, #555);
+      font-feature-settings: "liga" off, "clig" off;
+      font-family: "Graphik-medium";
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 160%;
+    }
+    .tao-book-faster {
+      color: var(--Gray-Scale-Darker, #555);
+      font-feature-settings: "liga" off, "clig" off;
+      font-family: Graphik-regular;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 160%;
+    }
+
+    .signin-link {
+      color: var(--IHG-Master-Brand-Deep-Blue, #1f4456);
+      font-feature-settings: "liga" off, "clig" off;
+      font-family: "Graphik-Medium";
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 160%;
+      text-decoration-line: underline;
+      text-decoration-style: solid;
+      text-decoration-skip-ink: none;
+      text-decoration-thickness: auto;
+      text-underline-offset: auto;
+      text-underline-position: from-font;
+      cursor: pointer;
+    }
+  }
+}
